@@ -1,0 +1,25 @@
+{
+  "name": "ci-cd-custom",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amr-mohamad-tech/ci-cd-custom.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/amr-mohamad-tech/ci-cd-custom/issues"
+  },
+  "homepage": "https://github.com/amr-mohamad-tech/ci-cd-custom#readme",
+  "dependencies": {
+    "@actions/core": "^3.0.1"
+  },
+  "devDependencies": {
+    "@vercel/ncc": "^0.45.1"
+  }
+}

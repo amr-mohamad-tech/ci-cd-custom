@@ -1,0 +1,17 @@
+name: CI/CD Custom Action
+
+description: Greet Someone
+
+inputs: 
+  who-to-great:
+  description: Who to greet
+  required:  true
+  default: Hello
+
+outputs:
+  times: 
+    description: time greeted
+
+runs: 
+  using: node20
+  main: dist/index.js
